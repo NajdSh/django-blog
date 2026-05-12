@@ -1,0 +1,15 @@
+{% extends 'master.html' %}
+{% block content %}
+
+<h2>Blogs</h2>
+<!-- عرض كل المدونات -->
+{% for blog in posts %}
+    <div>
+        <a href="/blogs/{{ blog.id }}/">
+            {{ blog.title }}
+        </a>
+    </div>
+    <hr>
+
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends 'master.html' %}
+{% block content %}
+
+<h2>Blog Details</h2>
+<!-- تفاصيل المدونة -->
+<div>
+    <h3>{{ post.title }}</h3>
+    <p>{{ post.content }}</p>
+    <p>Category: {{ post.category.name }}</p>
+    <p>Date: {{ post.date }}</p>
+</div>
+
+{% endblock %}

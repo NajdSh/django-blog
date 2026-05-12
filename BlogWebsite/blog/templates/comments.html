@@ -1,0 +1,14 @@
+{% extends 'master.html' %}
+{% block content %}
+
+<h2>Comments</h2>
+<!-- عرض كل التعليقات -->
+{% for comment in comments %}
+    <div>
+        <p>{{ comment.content }}</p>
+        <small>Blog ID: {{ comment.PostId.id }}</small>
+    </div>
+    <hr>
+
+{% endfor %}
+{% endblock %}
